@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Your Match — Pawfect Start</title>
+  <meta name="description" content="Answer five quick questions and discover which kind of puppy fits your lifestyle." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🐾</text></svg>" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="../index.html" class="brand"><span class="paw">🐾</span> Pawfect Start</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="breeds.html">Breeds</a></li>
+        <li><a href="care.html">Care Guide</a></li>
+        <li><a href="quiz.html">Find Your Match</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Just for fun</span>
+      <h1>Find your puppy match</h1>
+      <p>Five quick questions, one delightful (and entirely unscientific) result. Ready?</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="quiz" data-quiz>
+        <div class="quiz-progress"><div class="quiz-progress-bar"></div></div>
+
+        <div class="quiz-question">
+          <h3>1. What's your ideal weekend?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-trait="active">A long hike and a packed schedule</button>
+            <button class="quiz-option" data-trait="chill">Slow mornings and a good book</button>
+            <button class="quiz-option" data-trait="family">A backyard barbecue with everyone</button>
+            <button class="quiz-option" data-trait="compact">Café-hopping around the city</button>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3>2. How much space do you have?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-trait="active">A yard and room to roam</button>
+            <button class="quiz-option" data-trait="compact">A cozy apartment</button>
+            <button class="quiz-option" data-trait="family">A busy family home</button>
+            <button class="quiz-option" data-trait="chill">Quiet and just enough</button>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3>3. How do you feel about grooming?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-trait="compact">I'll happily fuss over a fluffy coat</button>
+            <button class="quiz-option" data-trait="chill">Low maintenance, please</button>
+            <button class="quiz-option" data-trait="family">A weekly brush is fine</button>
+            <button class="quiz-option" data-trait="active">Whatever keeps us moving</button>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3>4. Your energy level on a typical day?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-trait="active">Always on the go</button>
+            <button class="quiz-option" data-trait="chill">Calm and steady</button>
+            <button class="quiz-option" data-trait="family">Busy but balanced</button>
+            <button class="quiz-option" data-trait="compact">In bursts, then I recharge</button>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3>5. What do you want most from a pup?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-trait="family">A gentle, friendly companion</button>
+            <button class="quiz-option" data-trait="active">An adventure partner with a sharp mind</button>
+            <button class="quiz-option" data-trait="chill">A mellow shadow who loves the couch</button>
+            <button class="quiz-option" data-trait="compact">A big personality in a small package</button>
+          </div>
+        </div>
+
+        <div class="quiz-result">
+          <div class="result-art" data-result-art></div>
+          <span class="eyebrow">Your match</span>
+          <h3 data-result-name>Your Pup</h3>
+          <p class="section-lead" style="margin:0.6rem auto 1.6rem" data-result-text></p>
+          <button class="btn btn--primary" data-restart>Take it again</button>
+          <a href="breeds.html" class="btn btn--ghost">Browse all breeds</a>
+        </div>
+      </div>
+      <p class="center" style="margin-top:1.5rem;color:var(--cocoa-soft);font-size:0.9rem">Just for fun — every dog is an individual, and the best match is the one you'll love and commit to. 🐾</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand" style="color:#fff"><span class="paw">🐾</span> Pawfect Start</a>
+        <p>A cheerful, made-up guide to raising happy puppies. Always check with a real veterinarian for medical advice.</p>
+      </div>
+      <div><h4>Explore</h4><a href="breeds.html">Breeds</a><a href="care.html">Care Guide</a><a href="quiz.html">Find Your Match</a><a href="gallery.html">Gallery</a></div>
+      <div><h4>Topics</h4><a href="care.html#feeding">Feeding</a><a href="care.html#training">Training</a><a href="care.html#health">Health</a><a href="care.html#faq">FAQ</a></div>
+      <div><h4>Say hi</h4><a href="#">Instagram</a><a href="#">Newsletter</a><a href="#">Contact</a></div>
+    </div>
+    <div class="container footer-bottom">© <span data-year>2026</span> Pawfect Start · A fictional site made with love (and treats).</div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
